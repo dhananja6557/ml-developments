@@ -64,7 +64,7 @@ virtualenv env
 
 ```bash
 cd env/Scripts
-activate
+.\Activate.ps1
 ```
 
 # Go back  and check installed packages
